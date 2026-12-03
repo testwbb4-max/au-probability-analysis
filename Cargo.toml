@@ -1,0 +1,11 @@
+[package]
+name = "au-probability-analysis"
+version = "0.1.0"
+edition = "2021"
+description = "Probability, expected return and variance analysis for statistical research"
+license = "MIT"
+readme = "README.md"
+keywords = ["probability", "statistics", "variance", "modelling"]
+categories = ["mathematics", "science"]
+
+[dependencies]
